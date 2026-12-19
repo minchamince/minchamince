@@ -1,9 +1,9 @@
 ## intp 5w4 sx549 levf, 18уо, w2i, c+h
-<img width="50" height="250" src="https://file.garden/aybA_cOoihOm6vI0/unchanged%20man.jpg" width="475">
+<img width="250" height="50" src="https://file.garden/aybA_cOoihOm6vI0/unchanged%20man.jpg" width="475">
 <table align="center">
    <tr>
       <td style="vertical-align: top;">
-<img width="50" height="250" src="https://file.garden/aybA_cOoihOm6vI0/unchanged%20man%20(1).jpg" width="475">
+<img width="250" height="50" src="https://file.garden/aybA_cOoihOm6vI0/unchanged%20man%20(1).jpg" width="475">
 <table align="center">
    <tr>
        <td style="vertical-align: top;">
